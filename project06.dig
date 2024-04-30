@@ -3750,29 +3750,19 @@ Write Back</string>
       <pos x="3160" y="960"/>
     </visualElement>
     <visualElement>
-      <elementName>hazard-unit.dig</elementName>
-      <elementAttributes>
-        <entry>
-          <string>shapeType</string>
-          <shapeType>LAYOUT</shapeType>
-        </entry>
-      </elementAttributes>
-      <pos x="2620" y="-140"/>
-    </visualElement>
-    <visualElement>
       <elementName>Multiplexer</elementName>
       <elementAttributes>
         <entry>
-          <string>flipSelPos</string>
-          <boolean>true</boolean>
+          <string>Selector Bits</string>
+          <int>2</int>
         </entry>
         <entry>
           <string>Bits</string>
           <int>64</int>
         </entry>
         <entry>
-          <string>Selector Bits</string>
-          <int>2</int>
+          <string>flipSelPos</string>
+          <boolean>true</boolean>
         </entry>
       </elementAttributes>
       <pos x="1600" y="-20"/>
@@ -4128,6 +4118,20 @@ ALUR_3 or DMD ?</string>
         </entry>
       </elementAttributes>
       <pos x="2780" y="440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>forward-unit.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Forward</string>
+        </entry>
+        <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+      </elementAttributes>
+      <pos x="2620" y="-140"/>
     </visualElement>
   </visualElements>
   <wires>
