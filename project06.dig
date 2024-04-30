@@ -1190,20 +1190,6 @@
       <pos x="40" y="120"/>
     </visualElement>
     <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>EN</string>
-        </entry>
-      </elementAttributes>
-      <pos x="100" y="520"/>
-    </visualElement>
-    <visualElement>
       <elementName>And</elementName>
       <elementAttributes>
         <entry>
@@ -2479,16 +2465,6 @@ Decode Register Read</string>
       <pos x="540" y="800"/>
     </visualElement>
     <visualElement>
-      <elementName>Const</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="1"/>
-        </entry>
-      </elementAttributes>
-      <pos x="580" y="800"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -2744,16 +2720,6 @@ Decode Register Read</string>
         </entry>
       </elementAttributes>
       <pos x="1400" y="800"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Const</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="1"/>
-        </entry>
-      </elementAttributes>
-      <pos x="1440" y="800"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3033,20 +2999,6 @@ Execute</string>
         </entry>
       </elementAttributes>
       <pos x="2360" y="800"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="3"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>CLR</string>
-        </entry>
-      </elementAttributes>
-      <pos x="2400" y="800"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -4123,15 +4075,223 @@ ALUR_3 or DMD ?</string>
       <elementName>forward-unit.dig</elementName>
       <elementAttributes>
         <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+        <entry>
           <string>Label</string>
           <string>Forward</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2620" y="-140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>stall-unit.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Stall</string>
         </entry>
         <entry>
           <string>shapeType</string>
           <shapeType>LAYOUT</shapeType>
         </entry>
       </elementAttributes>
-      <pos x="2620" y="-140"/>
+      <pos x="2140" y="1280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>RFW_3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>MLD_3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>RR0_2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>WR_3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>RR1_2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>PC_EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2360" y="1300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>IF-DR_EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2360" y="1340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>DR-EX_EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2360" y="1380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>EX-MEM_CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2360" y="1420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>PC_EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>IF-DR_EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>DR-EX_EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="1440" y="800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>EX-MEM_CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2400" y="800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>EN</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2120" y="1420"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -4304,6 +4464,14 @@ ALUR_3 or DMD ?</string>
       <p2 x="1300" y="1420"/>
     </wire>
     <wire>
+      <p1 x="2340" y="1420"/>
+      <p2 x="2360" y="1420"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="1420"/>
+      <p2 x="2140" y="1420"/>
+    </wire>
+    <wire>
       <p1 x="1500" y="400"/>
       <p2 x="1780" y="400"/>
     </wire>
@@ -4410,6 +4578,14 @@ ALUR_3 or DMD ?</string>
     <wire>
       <p1 x="1280" y="1300"/>
       <p2 x="1300" y="1300"/>
+    </wire>
+    <wire>
+      <p1 x="2340" y="1300"/>
+      <p2 x="2360" y="1300"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="1300"/>
+      <p2 x="2140" y="1300"/>
     </wire>
     <wire>
       <p1 x="1040" y="280"/>
@@ -4620,6 +4796,10 @@ ALUR_3 or DMD ?</string>
       <p2 x="1060" y="680"/>
     </wire>
     <wire>
+      <p1 x="2120" y="1320"/>
+      <p2 x="2140" y="1320"/>
+    </wire>
+    <wire>
       <p1 x="-20" y="940"/>
       <p2 x="860" y="940"/>
     </wire>
@@ -4794,6 +4974,14 @@ ALUR_3 or DMD ?</string>
     <wire>
       <p1 x="900" y="60"/>
       <p2 x="920" y="60"/>
+    </wire>
+    <wire>
+      <p1 x="2340" y="1340"/>
+      <p2 x="2360" y="1340"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="1340"/>
+      <p2 x="2140" y="1340"/>
     </wire>
     <wire>
       <p1 x="1160" y="320"/>
@@ -5016,6 +5204,10 @@ ALUR_3 or DMD ?</string>
       <p2 x="1300" y="1360"/>
     </wire>
     <wire>
+      <p1 x="2120" y="1360"/>
+      <p2 x="2140" y="1360"/>
+    </wire>
+    <wire>
       <p1 x="900" y="80"/>
       <p2 x="920" y="80"/>
     </wire>
@@ -5196,6 +5388,14 @@ ALUR_3 or DMD ?</string>
       <p2 x="1180" y="740"/>
     </wire>
     <wire>
+      <p1 x="2340" y="1380"/>
+      <p2 x="2360" y="1380"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="1380"/>
+      <p2 x="2140" y="1380"/>
+    </wire>
+    <wire>
       <p1 x="2420" y="360"/>
       <p2 x="2540" y="360"/>
     </wire>
@@ -5342,6 +5542,10 @@ ALUR_3 or DMD ?</string>
     <wire>
       <p1 x="1580" y="-120"/>
       <p2 x="1600" y="-120"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="1400"/>
+      <p2 x="2140" y="1400"/>
     </wire>
     <wire>
       <p1 x="1940" y="120"/>
@@ -5564,16 +5768,16 @@ ALUR_3 or DMD ?</string>
       <p2 x="540" y="800"/>
     </wire>
     <wire>
-      <p1 x="1440" y="780"/>
-      <p2 x="1440" y="800"/>
-    </wire>
-    <wire>
       <p1 x="2720" y="1000"/>
       <p2 x="2720" y="1020"/>
     </wire>
     <wire>
       <p1 x="2720" y="1040"/>
       <p2 x="2720" y="1080"/>
+    </wire>
+    <wire>
+      <p1 x="1440" y="780"/>
+      <p2 x="1440" y="800"/>
     </wire>
     <wire>
       <p1 x="1060" y="1000"/>
@@ -5672,12 +5876,12 @@ ALUR_3 or DMD ?</string>
       <p2 x="3140" y="960"/>
     </wire>
     <wire>
-      <p1 x="580" y="780"/>
-      <p2 x="580" y="800"/>
-    </wire>
-    <wire>
       <p1 x="1860" y="580"/>
       <p2 x="1860" y="800"/>
+    </wire>
+    <wire>
+      <p1 x="580" y="780"/>
+      <p2 x="580" y="800"/>
     </wire>
     <wire>
       <p1 x="1480" y="780"/>
