@@ -47,7 +47,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>IF-EX_CLR</string>
+          <string>IF-DR_CLR</string>
         </entry>
       </elementAttributes>
       <pos x="540" y="200"/>
@@ -57,7 +57,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>EX-DR_CLR</string>
+          <string>DR-EX_CLR</string>
         </entry>
       </elementAttributes>
       <pos x="540" y="260"/>
