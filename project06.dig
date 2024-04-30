@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <circuit>
-  <version>1</version>
+  <version>2</version>
   <attributes/>
   <visualElements>
     <visualElement>
@@ -966,7 +966,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>CLK</string>
+          <string>nCLK</string>
         </entry>
       </elementAttributes>
       <pos x="1040" y="600"/>
@@ -3719,6 +3719,16 @@ Write Back</string>
       </elementAttributes>
       <pos x="3040" y="1060"/>
     </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>nCLK</string>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="0"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -3752,6 +3762,10 @@ Write Back</string>
     <wire>
       <p1 x="900" y="0"/>
       <p2 x="920" y="0"/>
+    </wire>
+    <wire>
+      <p1 x="260" y="0"/>
+      <p2 x="280" y="0"/>
     </wire>
     <wire>
       <p1 x="120" y="260"/>
@@ -4143,7 +4157,7 @@ Write Back</string>
     </wire>
     <wire>
       <p1 x="240" y="40"/>
-      <p2 x="280" y="40"/>
+      <p2 x="260" y="40"/>
     </wire>
     <wire>
       <p1 x="740" y="40"/>
@@ -4156,6 +4170,10 @@ Write Back</string>
     <wire>
       <p1 x="2000" y="40"/>
       <p2 x="2020" y="40"/>
+    </wire>
+    <wire>
+      <p1 x="260" y="40"/>
+      <p2 x="280" y="40"/>
     </wire>
     <wire>
       <p1 x="-20" y="940"/>
@@ -4960,6 +4978,10 @@ Write Back</string>
     <wire>
       <p1 x="900" y="240"/>
       <p2 x="900" y="300"/>
+    </wire>
+    <wire>
+      <p1 x="260" y="0"/>
+      <p2 x="260" y="40"/>
     </wire>
     <wire>
       <p1 x="780" y="460"/>
