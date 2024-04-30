@@ -274,7 +274,7 @@
           <string>stall</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="180"/>
+      <pos x="840" y="220"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -288,7 +288,7 @@
           <string>EN-ORG</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="220"/>
+      <pos x="840" y="180"/>
     </visualElement>
     <visualElement>
       <elementName>Multiplexer</elementName>
@@ -326,7 +326,7 @@
           <string>stall</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="280"/>
+      <pos x="840" y="320"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -340,7 +340,7 @@
           <string>EN</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="320"/>
+      <pos x="840" y="280"/>
     </visualElement>
     <visualElement>
       <elementName>Multiplexer</elementName>
@@ -378,7 +378,7 @@
           <string>stall</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="380"/>
+      <pos x="840" y="420"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -392,7 +392,7 @@
           <string>EN</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="420"/>
+      <pos x="840" y="380"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
@@ -460,7 +460,7 @@
           <string>CLR</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="480"/>
+      <pos x="840" y="520"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -474,7 +474,7 @@
           <string>CLR-ORG</string>
         </entry>
       </elementAttributes>
-      <pos x="840" y="520"/>
+      <pos x="840" y="480"/>
     </visualElement>
   </visualElements>
   <wires>
