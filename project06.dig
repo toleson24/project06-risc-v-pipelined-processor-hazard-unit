@@ -3729,6 +3729,36 @@ Write Back</string>
       </elementAttributes>
       <pos x="280" y="0"/>
     </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>ALUR_3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2580" y="320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>ALUR_4</string>
+        </entry>
+      </elementAttributes>
+      <pos x="3320" y="420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>hazard-unit.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+      </elementAttributes>
+      <pos x="2620" y="-140"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -4076,6 +4106,10 @@ Write Back</string>
       <p2 x="1180" y="160"/>
     </wire>
     <wire>
+      <p1 x="3040" y="420"/>
+      <p2 x="3300" y="420"/>
+    </wire>
+    <wire>
       <p1 x="2780" y="420"/>
       <p2 x="2920" y="420"/>
     </wire>
@@ -4092,10 +4126,6 @@ Write Back</string>
       <p2 x="960" y="420"/>
     </wire>
     <wire>
-      <p1 x="3040" y="420"/>
-      <p2 x="3300" y="420"/>
-    </wire>
-    <wire>
       <p1 x="1280" y="420"/>
       <p2 x="1380" y="420"/>
     </wire>
@@ -4110,6 +4140,10 @@ Write Back</string>
     <wire>
       <p1 x="1500" y="420"/>
       <p2 x="1620" y="420"/>
+    </wire>
+    <wire>
+      <p1 x="3300" y="420"/>
+      <p2 x="3320" y="420"/>
     </wire>
     <wire>
       <p1 x="3320" y="1060"/>
@@ -4374,6 +4408,10 @@ Write Back</string>
     <wire>
       <p1 x="2420" y="320"/>
       <p2 x="2440" y="320"/>
+    </wire>
+    <wire>
+      <p1 x="2560" y="320"/>
+      <p2 x="2580" y="320"/>
     </wire>
     <wire>
       <p1 x="500" y="1600"/>
@@ -4970,6 +5008,10 @@ Write Back</string>
     <wire>
       <p1 x="1920" y="1040"/>
       <p2 x="1920" y="1080"/>
+    </wire>
+    <wire>
+      <p1 x="2560" y="320"/>
+      <p2 x="2560" y="340"/>
     </wire>
     <wire>
       <p1 x="2560" y="340"/>
