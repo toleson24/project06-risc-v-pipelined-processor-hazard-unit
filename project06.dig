@@ -3744,7 +3744,7 @@ Write Back</string>
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>MRD_4</string>
+          <string>MRD</string>
         </entry>
       </elementAttributes>
       <pos x="3160" y="960"/>
@@ -3932,7 +3932,7 @@ Write Back</string>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>MRD_4</string>
+          <string>MRD</string>
         </entry>
       </elementAttributes>
       <pos x="1580" y="20"/>
@@ -4030,7 +4030,7 @@ Write Back</string>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>MRD_4</string>
+          <string>MRD</string>
         </entry>
       </elementAttributes>
       <pos x="1580" y="-100"/>
