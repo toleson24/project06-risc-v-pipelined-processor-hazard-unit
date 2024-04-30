@@ -14,11 +14,11 @@
     </entry>
     <entry>
       <string>Height</string>
-      <int>8</int>
+      <int>6</int>
     </entry>
     <entry>
       <string>Width</string>
-      <int>6</int>
+      <int>12</int>
     </entry>
   </attributes>
   <visualElements>
