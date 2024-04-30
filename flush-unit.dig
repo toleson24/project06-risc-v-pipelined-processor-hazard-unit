@@ -1,7 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <circuit>
   <version>2</version>
-  <attributes/>
+  <attributes>
+    <entry>
+      <string>shapeType</string>
+      <shapeType>LAYOUT</shapeType>
+    </entry>
+    <entry>
+      <string>romContent</string>
+      <romList>
+        <roms/>
+      </romList>
+    </entry>
+    <entry>
+      <string>Height</string>
+      <int>4</int>
+    </entry>
+    <entry>
+      <string>Width</string>
+      <int>10</int>
+    </entry>
+  </attributes>
   <visualElements>
     <visualElement>
       <elementName>In</elementName>
@@ -31,7 +50,7 @@
           <string>IF-EX_CLR</string>
         </entry>
       </elementAttributes>
-      <pos x="520" y="200"/>
+      <pos x="540" y="200"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -41,7 +60,7 @@
           <string>EX-DR_CLR</string>
         </entry>
       </elementAttributes>
-      <pos x="520" y="260"/>
+      <pos x="540" y="260"/>
     </visualElement>
     <visualElement>
       <elementName>Multiplexer</elementName>
@@ -51,12 +70,12 @@
           <boolean>true</boolean>
         </entry>
       </elementAttributes>
-      <pos x="440" y="240"/>
+      <pos x="460" y="240"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
       <elementAttributes/>
-      <pos x="420" y="240"/>
+      <pos x="440" y="280"/>
     </visualElement>
     <visualElement>
       <elementName>Comparator</elementName>
@@ -71,44 +90,52 @@
   </visualElements>
   <wires>
     <wire>
-      <p1 x="420" y="240"/>
-      <p2 x="440" y="240"/>
-    </wire>
-    <wire>
-      <p1 x="480" y="260"/>
-      <p2 x="500" y="260"/>
+      <p1 x="400" y="240"/>
+      <p2 x="460" y="240"/>
     </wire>
     <wire>
       <p1 x="500" y="260"/>
       <p2 x="520" y="260"/>
     </wire>
     <wire>
+      <p1 x="520" y="260"/>
+      <p2 x="540" y="260"/>
+    </wire>
+    <wire>
+      <p1 x="440" y="280"/>
+      <p2 x="460" y="280"/>
+    </wire>
+    <wire>
+      <p1 x="280" y="280"/>
+      <p2 x="400" y="280"/>
+    </wire>
+    <wire>
       <p1 x="280" y="200"/>
       <p2 x="320" y="200"/>
     </wire>
     <wire>
-      <p1 x="500" y="200"/>
-      <p2 x="520" y="200"/>
-    </wire>
-    <wire>
-      <p1 x="280" y="280"/>
-      <p2 x="440" y="280"/>
+      <p1 x="520" y="200"/>
+      <p2 x="540" y="200"/>
     </wire>
     <wire>
       <p1 x="380" y="220"/>
-      <p2 x="460" y="220"/>
+      <p2 x="480" y="220"/>
     </wire>
     <wire>
       <p1 x="300" y="220"/>
       <p2 x="320" y="220"/>
     </wire>
     <wire>
-      <p1 x="500" y="200"/>
-      <p2 x="500" y="260"/>
+      <p1 x="400" y="240"/>
+      <p2 x="400" y="280"/>
     </wire>
     <wire>
-      <p1 x="460" y="220"/>
-      <p2 x="460" y="240"/>
+      <p1 x="480" y="220"/>
+      <p2 x="480" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="520" y="200"/>
+      <p2 x="520" y="260"/>
     </wire>
   </wires>
   <measurementOrdering/>
