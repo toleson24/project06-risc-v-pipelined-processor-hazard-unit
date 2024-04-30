@@ -3860,10 +3860,10 @@ Write Back</string>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>DMD</string>
+          <string>ALUR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="0"/>
+      <pos x="1580" y="20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3877,7 +3877,7 @@ Write Back</string>
           <string>MRD</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="20"/>
+      <pos x="1580" y="0"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -3961,7 +3961,7 @@ Write Back</string>
           <string>ALUR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-120"/>
+      <pos x="1580" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3975,7 +3975,7 @@ Write Back</string>
           <string>MRD</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-100"/>
+      <pos x="1580" y="-120"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -4062,16 +4062,6 @@ ALUR_3 or DMD ?</string>
       <pos x="1520" y="-280"/>
     </visualElement>
     <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>NetName</string>
-          <string>DMD</string>
-        </entry>
-      </elementAttributes>
-      <pos x="2780" y="440"/>
-    </visualElement>
-    <visualElement>
       <elementName>forward-unit.dig</elementName>
       <elementAttributes>
         <entry>
@@ -4089,12 +4079,12 @@ ALUR_3 or DMD ?</string>
       <elementName>stall-unit.dig</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>Stall</string>
-        </entry>
-        <entry>
           <string>shapeType</string>
           <shapeType>LAYOUT</shapeType>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Stall</string>
         </entry>
       </elementAttributes>
       <pos x="2140" y="1280"/>
@@ -4292,6 +4282,68 @@ ALUR_3 or DMD ?</string>
         </entry>
       </elementAttributes>
       <pos x="2120" y="1420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>flush-unit.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Flush</string>
+        </entry>
+        <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+      </elementAttributes>
+      <pos x="80" y="1280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>IF-EX_CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="300" y="1300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>EX-DR_CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="300" y="1340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>PCbr_2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="60" y="1300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="60" y="1340"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -4586,6 +4638,14 @@ ALUR_3 or DMD ?</string>
     <wire>
       <p1 x="2120" y="1300"/>
       <p2 x="2140" y="1300"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="1300"/>
+      <p2 x="80" y="1300"/>
+    </wire>
+    <wire>
+      <p1 x="280" y="1300"/>
+      <p2 x="300" y="1300"/>
     </wire>
     <wire>
       <p1 x="1040" y="280"/>
@@ -4940,10 +5000,6 @@ ALUR_3 or DMD ?</string>
       <p2 x="2300" y="440"/>
     </wire>
     <wire>
-      <p1 x="2760" y="440"/>
-      <p2 x="2780" y="440"/>
-    </wire>
-    <wire>
       <p1 x="500" y="1720"/>
       <p2 x="520" y="1720"/>
     </wire>
@@ -4982,6 +5038,14 @@ ALUR_3 or DMD ?</string>
     <wire>
       <p1 x="2120" y="1340"/>
       <p2 x="2140" y="1340"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="1340"/>
+      <p2 x="80" y="1340"/>
+    </wire>
+    <wire>
+      <p1 x="280" y="1340"/>
+      <p2 x="300" y="1340"/>
     </wire>
     <wire>
       <p1 x="1160" y="320"/>
@@ -5897,10 +5961,6 @@ ALUR_3 or DMD ?</string>
     </wire>
     <wire>
       <p1 x="2760" y="420"/>
-      <p2 x="2760" y="440"/>
-    </wire>
-    <wire>
-      <p1 x="2760" y="440"/>
       <p2 x="2760" y="460"/>
     </wire>
     <wire>
