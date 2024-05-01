@@ -3363,7 +3363,7 @@ Memory</string>
           <string>CLR</string>
         </entry>
       </elementAttributes>
-      <pos x="3020" y="800"/>
+      <pos x="3060" y="820"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3689,7 +3689,7 @@ Write Back</string>
           <boolean>true</boolean>
         </entry>
       </elementAttributes>
-      <pos x="1600" y="-20"/>
+      <pos x="1560" y="60"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3703,7 +3703,7 @@ Write Back</string>
           <string>RFW_3</string>
         </entry>
       </elementAttributes>
-      <pos x="2660" y="40"/>
+      <pos x="2660" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3717,7 +3717,7 @@ Write Back</string>
           <string>RFW_4</string>
         </entry>
       </elementAttributes>
-      <pos x="2740" y="40"/>
+      <pos x="2740" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3731,7 +3731,7 @@ Write Back</string>
           <string>WR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="2620" y="40"/>
+      <pos x="2620" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3745,7 +3745,7 @@ Write Back</string>
           <string>WR_4</string>
         </entry>
       </elementAttributes>
-      <pos x="2700" y="40"/>
+      <pos x="2700" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3759,7 +3759,7 @@ Write Back</string>
           <string>RR0_2</string>
         </entry>
       </elementAttributes>
-      <pos x="2540" y="-60"/>
+      <pos x="2540" y="-20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3773,7 +3773,7 @@ Write Back</string>
           <string>RR1_2</string>
         </entry>
       </elementAttributes>
-      <pos x="2540" y="-20"/>
+      <pos x="2540" y="20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3783,7 +3783,7 @@ Write Back</string>
           <string>FRD_0</string>
         </entry>
       </elementAttributes>
-      <pos x="2820" y="-60"/>
+      <pos x="2820" y="-20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3793,7 +3793,7 @@ Write Back</string>
           <string>FRD_1</string>
         </entry>
       </elementAttributes>
-      <pos x="2820" y="-20"/>
+      <pos x="2820" y="20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3807,7 +3807,7 @@ Write Back</string>
           <string>FRD_1</string>
         </entry>
       </elementAttributes>
-      <pos x="1600" y="-40"/>
+      <pos x="1560" y="40"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3821,7 +3821,7 @@ Write Back</string>
           <string>RD1_2</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-20"/>
+      <pos x="1540" y="60"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3835,7 +3835,7 @@ Write Back</string>
           <string>ALUR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="20"/>
+      <pos x="1540" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3849,7 +3849,7 @@ Write Back</string>
           <string>MRD</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="0"/>
+      <pos x="1540" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -3863,7 +3863,7 @@ Write Back</string>
           <int>64</int>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="40"/>
+      <pos x="1540" y="120"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3873,7 +3873,7 @@ Write Back</string>
           <string>RD1Out</string>
         </entry>
       </elementAttributes>
-      <pos x="1660" y="20"/>
+      <pos x="1620" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Multiplexer</elementName>
@@ -3891,7 +3891,7 @@ Write Back</string>
           <boolean>true</boolean>
         </entry>
       </elementAttributes>
-      <pos x="1600" y="-140"/>
+      <pos x="1560" y="-60"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3905,7 +3905,7 @@ Write Back</string>
           <string>FRD_0</string>
         </entry>
       </elementAttributes>
-      <pos x="1600" y="-160"/>
+      <pos x="1560" y="-80"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3919,7 +3919,7 @@ Write Back</string>
           <string>RD0_2</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-140"/>
+      <pos x="1540" y="-60"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3933,7 +3933,7 @@ Write Back</string>
           <string>ALUR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-100"/>
+      <pos x="1540" y="-20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3947,7 +3947,7 @@ Write Back</string>
           <string>MRD</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-120"/>
+      <pos x="1540" y="-40"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -3961,7 +3961,7 @@ Write Back</string>
           <int>64</int>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="-80"/>
+      <pos x="1540" y="0"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3971,7 +3971,7 @@ Write Back</string>
           <string>RD0Out</string>
         </entry>
       </elementAttributes>
-      <pos x="1660" y="-100"/>
+      <pos x="1620" y="-20"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -4033,7 +4033,7 @@ Write Back</string>
           <string>Forward</string>
         </entry>
       </elementAttributes>
-      <pos x="2560" y="-100"/>
+      <pos x="2560" y="-60"/>
     </visualElement>
     <visualElement>
       <elementName>stall-unit.dig</elementName>
@@ -4154,7 +4154,7 @@ Write Back</string>
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>EX-MEM_CLR</string>
+          <string>MEMReg_CLR</string>
         </entry>
       </elementAttributes>
       <pos x="2360" y="1420"/>
@@ -4210,7 +4210,7 @@ Write Back</string>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>EX-MEM_CLR</string>
+          <string>MEMReg_CLR</string>
         </entry>
       </elementAttributes>
       <pos x="2400" y="800"/>
@@ -4325,7 +4325,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-520" y="620"/>
+      <pos x="2780" y="1300"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -4347,7 +4347,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-520" y="700"/>
+      <pos x="2780" y="1420"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -4369,7 +4369,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-520" y="780"/>
+      <pos x="2780" y="1540"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -4391,7 +4391,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-520" y="860"/>
+      <pos x="2780" y="1660"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -4413,7 +4413,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-280" y="620"/>
+      <pos x="3020" y="1300"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -4435,7 +4435,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-280" y="700"/>
+      <pos x="3020" y="1420"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -4514,7 +4514,21 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-280" y="780"/>
+      <pos x="3020" y="1540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>MEMReg_CLR</string>
+        </entry>
+      </elementAttributes>
+      <pos x="3020" y="800"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -4555,12 +4569,12 @@ end while
       <p2 x="280" y="0"/>
     </wire>
     <wire>
-      <p1 x="1580" y="0"/>
-      <p2 x="1600" y="0"/>
-    </wire>
-    <wire>
       <p1 x="320" y="0"/>
       <p2 x="340" y="0"/>
+    </wire>
+    <wire>
+      <p1 x="1540" y="0"/>
+      <p2 x="1560" y="0"/>
     </wire>
     <wire>
       <p1 x="120" y="260"/>
@@ -4649,10 +4663,6 @@ end while
     <wire>
       <p1 x="2420" y="520"/>
       <p2 x="2440" y="520"/>
-    </wire>
-    <wire>
-      <p1 x="1580" y="-140"/>
-      <p2 x="1600" y="-140"/>
     </wire>
     <wire>
       <p1 x="900" y="140"/>
@@ -4747,8 +4757,12 @@ end while
       <p2 x="920" y="-20"/>
     </wire>
     <wire>
-      <p1 x="1580" y="-20"/>
-      <p2 x="1600" y="-20"/>
+      <p1 x="1540" y="-20"/>
+      <p2 x="1560" y="-20"/>
+    </wire>
+    <wire>
+      <p1 x="1600" y="-20"/>
+      <p2 x="1620" y="-20"/>
     </wire>
     <wire>
       <p1 x="2800" y="-20"/>
@@ -4757,6 +4771,22 @@ end while
     <wire>
       <p1 x="2540" y="-20"/>
       <p2 x="2560" y="-20"/>
+    </wire>
+    <wire>
+      <p1 x="2800" y="20"/>
+      <p2 x="2820" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="2540" y="20"/>
+      <p2 x="2560" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="40" y="20"/>
+      <p2 x="160" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="900" y="20"/>
+      <p2 x="920" y="20"/>
     </wire>
     <wire>
       <p1 x="220" y="660"/>
@@ -4777,22 +4807,6 @@ end while
     <wire>
       <p1 x="3040" y="660"/>
       <p2 x="3060" y="660"/>
-    </wire>
-    <wire>
-      <p1 x="40" y="20"/>
-      <p2 x="160" y="20"/>
-    </wire>
-    <wire>
-      <p1 x="900" y="20"/>
-      <p2 x="920" y="20"/>
-    </wire>
-    <wire>
-      <p1 x="1580" y="20"/>
-      <p2 x="1600" y="20"/>
-    </wire>
-    <wire>
-      <p1 x="1640" y="20"/>
-      <p2 x="1660" y="20"/>
     </wire>
     <wire>
       <p1 x="1540" y="1300"/>
@@ -4911,10 +4925,6 @@ end while
       <p2 x="3060" y="540"/>
     </wire>
     <wire>
-      <p1 x="1600" y="-160"/>
-      <p2 x="1620" y="-160"/>
-    </wire>
-    <wire>
       <p1 x="1820" y="800"/>
       <p2 x="1860" y="800"/>
     </wire>
@@ -4983,12 +4993,12 @@ end while
       <p2 x="920" y="-40"/>
     </wire>
     <wire>
-      <p1 x="1600" y="-40"/>
-      <p2 x="1620" y="-40"/>
+      <p1 x="1540" y="-40"/>
+      <p2 x="1560" y="-40"/>
     </wire>
     <wire>
-      <p1 x="1580" y="40"/>
-      <p2 x="1600" y="40"/>
+      <p1 x="1560" y="40"/>
+      <p2 x="1580" y="40"/>
     </wire>
     <wire>
       <p1 x="240" y="40"/>
@@ -5187,20 +5197,16 @@ end while
       <p2 x="1300" y="1720"/>
     </wire>
     <wire>
+      <p1 x="1540" y="-60"/>
+      <p2 x="1560" y="-60"/>
+    </wire>
+    <wire>
       <p1 x="900" y="-60"/>
       <p2 x="920" y="-60"/>
     </wire>
     <wire>
-      <p1 x="2800" y="-60"/>
-      <p2 x="2820" y="-60"/>
-    </wire>
-    <wire>
-      <p1 x="2540" y="-60"/>
-      <p2 x="2560" y="-60"/>
-    </wire>
-    <wire>
-      <p1 x="1160" y="700"/>
-      <p2 x="1180" y="700"/>
+      <p1 x="1540" y="60"/>
+      <p2 x="1560" y="60"/>
     </wire>
     <wire>
       <p1 x="120" y="60"/>
@@ -5209,6 +5215,10 @@ end while
     <wire>
       <p1 x="900" y="60"/>
       <p2 x="920" y="60"/>
+    </wire>
+    <wire>
+      <p1 x="1160" y="700"/>
+      <p2 x="1180" y="700"/>
     </wire>
     <wire>
       <p1 x="2340" y="1340"/>
@@ -5403,8 +5413,20 @@ end while
       <p2 x="40" y="460"/>
     </wire>
     <wire>
-      <p1 x="1580" y="-80"/>
-      <p2 x="1600" y="-80"/>
+      <p1 x="1560" y="-80"/>
+      <p2 x="1580" y="-80"/>
+    </wire>
+    <wire>
+      <p1 x="1540" y="80"/>
+      <p2 x="1560" y="80"/>
+    </wire>
+    <wire>
+      <p1 x="900" y="80"/>
+      <p2 x="920" y="80"/>
+    </wire>
+    <wire>
+      <p1 x="1720" y="80"/>
+      <p2 x="1960" y="80"/>
     </wire>
     <wire>
       <p1 x="2420" y="720"/>
@@ -5449,14 +5471,6 @@ end while
     <wire>
       <p1 x="2120" y="1360"/>
       <p2 x="2140" y="1360"/>
-    </wire>
-    <wire>
-      <p1 x="900" y="80"/>
-      <p2 x="920" y="80"/>
-    </wire>
-    <wire>
-      <p1 x="1720" y="80"/>
-      <p2 x="1960" y="80"/>
     </wire>
     <wire>
       <p1 x="2540" y="340"/>
@@ -5595,12 +5609,12 @@ end while
       <p2 x="2660" y="1120"/>
     </wire>
     <wire>
-      <p1 x="1580" y="-100"/>
-      <p2 x="1600" y="-100"/>
+      <p1 x="1540" y="100"/>
+      <p2 x="1560" y="100"/>
     </wire>
     <wire>
-      <p1 x="1640" y="-100"/>
-      <p2 x="1660" y="-100"/>
+      <p1 x="1600" y="100"/>
+      <p2 x="1620" y="100"/>
     </wire>
     <wire>
       <p1 x="2100" y="100"/>
@@ -5775,12 +5789,8 @@ end while
       <p2 x="260" y="500"/>
     </wire>
     <wire>
-      <p1 x="1580" y="-120"/>
-      <p2 x="1600" y="-120"/>
-    </wire>
-    <wire>
-      <p1 x="2120" y="1400"/>
-      <p2 x="2140" y="1400"/>
+      <p1 x="1540" y="120"/>
+      <p2 x="1560" y="120"/>
     </wire>
     <wire>
       <p1 x="1940" y="120"/>
@@ -5797,6 +5807,10 @@ end while
     <wire>
       <p1 x="1160" y="120"/>
       <p2 x="1280" y="120"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="1400"/>
+      <p2 x="2140" y="1400"/>
     </wire>
     <wire>
       <p1 x="1640" y="760"/>
@@ -5939,8 +5953,8 @@ end while
       <p2 x="2700" y="1080"/>
     </wire>
     <wire>
-      <p1 x="2700" y="20"/>
-      <p2 x="2700" y="40"/>
+      <p1 x="2700" y="60"/>
+      <p2 x="2700" y="80"/>
     </wire>
     <wire>
       <p1 x="3340" y="1000"/>
@@ -6051,12 +6065,20 @@ end while
       <p2 x="300" y="1080"/>
     </wire>
     <wire>
+      <p1 x="1580" y="-80"/>
+      <p2 x="1580" y="-60"/>
+    </wire>
+    <wire>
+      <p1 x="1580" y="40"/>
+      <p2 x="1580" y="60"/>
+    </wire>
+    <wire>
       <p1 x="1840" y="560"/>
       <p2 x="1840" y="720"/>
     </wire>
     <wire>
-      <p1 x="2740" y="20"/>
-      <p2 x="2740" y="40"/>
+      <p1 x="2740" y="60"/>
+      <p2 x="2740" y="80"/>
     </wire>
     <wire>
       <p1 x="2740" y="1060"/>
@@ -6091,8 +6113,8 @@ end while
       <p2 x="2360" y="800"/>
     </wire>
     <wire>
-      <p1 x="2620" y="20"/>
-      <p2 x="2620" y="40"/>
+      <p1 x="2620" y="60"/>
+      <p2 x="2620" y="80"/>
     </wire>
     <wire>
       <p1 x="3260" y="1000"/>
@@ -6187,16 +6209,8 @@ end while
       <p2 x="2000" y="240"/>
     </wire>
     <wire>
-      <p1 x="1620" y="-160"/>
-      <p2 x="1620" y="-140"/>
-    </wire>
-    <wire>
       <p1 x="1620" y="420"/>
       <p2 x="1620" y="880"/>
-    </wire>
-    <wire>
-      <p1 x="1620" y="-40"/>
-      <p2 x="1620" y="-20"/>
     </wire>
     <wire>
       <p1 x="340" y="1060"/>
@@ -6267,8 +6281,8 @@ end while
       <p2 x="100" y="480"/>
     </wire>
     <wire>
-      <p1 x="2660" y="20"/>
-      <p2 x="2660" y="40"/>
+      <p1 x="2660" y="60"/>
+      <p2 x="2660" y="80"/>
     </wire>
     <wire>
       <p1 x="1640" y="280"/>
@@ -6325,6 +6339,10 @@ end while
     <wire>
       <p1 x="240" y="260"/>
       <p2 x="240" y="320"/>
+    </wire>
+    <wire>
+      <p1 x="3060" y="800"/>
+      <p2 x="3060" y="820"/>
     </wire>
     <wire>
       <p1 x="1780" y="280"/>
