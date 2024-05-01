@@ -1435,7 +1435,7 @@
           <string>done</string>
         </entry>
       </elementAttributes>
-      <pos x="1540" y="1480"/>
+      <pos x="1540" y="1540"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -1445,7 +1445,7 @@
           <string>DONE</string>
         </entry>
       </elementAttributes>
-      <pos x="1580" y="1480"/>
+      <pos x="1580" y="1540"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -4306,138 +4306,6 @@ Write Back</string>
       <pos x="60" y="1340"/>
     </visualElement>
     <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>00-add-3nop-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   0    x  x
-end while
-1  0   0   0    4  1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="2780" y="1300"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>01-add-2nop-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   1    x  x
-end while
-1  0   0   0    4  1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="2780" y="1420"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>02-jal-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   2    x  x
-end while
-1  0   0   0    4  1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="2780" y="1540"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>03-ld-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   3    x  x
-end while
-1  0   0   0    100 1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="2780" y="1660"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>04-add-fwd-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   4    x  x
-end while
-1  0   0   0    3  1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="3020" y="1300"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>05-ld-stl-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   5    x  x
-end while
-1  0   0   0    2  1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="3020" y="1420"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -4495,6 +4363,170 @@ end while
       <pos x="0" y="460"/>
     </visualElement>
     <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A3</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>64</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>hex</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="1580" y="1480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>x13</string>
+        </entry>
+      </elementAttributes>
+      <pos x="1540" y="1480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>00-add-3nop-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   0    x  x
+end while
+1  0   0   0    4  1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="2800" y="1300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>01-add-2nop-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   1    x  x
+end while
+1  0   0   0    4  1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="2800" y="1420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>02-jal-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   2    x  x
+end while
+1  0   0   0    4  1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="2800" y="1540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>03-ld-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   3    x  x
+end while
+1  0   0   0    100 1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="2800" y="1660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>04-add-fwd-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   4    x  x
+end while
+1  0   0   0    3  1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="3080" y="1300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>05-ld-stl-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   5    x  x
+end while
+1  0   0   0    2  1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="3080" y="1420"/>
+    </visualElement>
+    <visualElement>
       <elementName>Testcase</elementName>
       <elementAttributes>
         <entry>
@@ -4514,7 +4546,7 @@ end while
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="3020" y="1540"/>
+      <pos x="3080" y="1540"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -4609,6 +4641,10 @@ end while
     <wire>
       <p1 x="1280" y="1540"/>
       <p2 x="1300" y="1540"/>
+    </wire>
+    <wire>
+      <p1 x="1540" y="1540"/>
+      <p2 x="1580" y="1540"/>
     </wire>
     <wire>
       <p1 x="3220" y="900"/>
@@ -5315,10 +5351,6 @@ end while
       <p2 x="520" y="1480"/>
     </wire>
     <wire>
-      <p1 x="1540" y="1480"/>
-      <p2 x="1580" y="1480"/>
-    </wire>
-    <wire>
       <p1 x="760" y="1480"/>
       <p2 x="780" y="1480"/>
     </wire>
@@ -5329,6 +5361,10 @@ end while
     <wire>
       <p1 x="1280" y="1480"/>
       <p2 x="1300" y="1480"/>
+    </wire>
+    <wire>
+      <p1 x="1540" y="1480"/>
+      <p2 x="1580" y="1480"/>
     </wire>
     <wire>
       <p1 x="1020" y="200"/>
