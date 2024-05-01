@@ -3651,7 +3651,7 @@ Write Back</string>
           <string>nCLK</string>
         </entry>
       </elementAttributes>
-      <pos x="280" y="0"/>
+      <pos x="340" y="0"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -4487,6 +4487,11 @@ end while
       </elementAttributes>
       <pos x="1480" y="800"/>
     </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="280" y="0"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -4528,6 +4533,10 @@ end while
     <wire>
       <p1 x="1580" y="0"/>
       <p2 x="1600" y="0"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="0"/>
+      <p2 x="340" y="0"/>
     </wire>
     <wire>
       <p1 x="120" y="260"/>
