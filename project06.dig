@@ -3363,7 +3363,7 @@ Memory</string>
           <string>CLR</string>
         </entry>
       </elementAttributes>
-      <pos x="3060" y="820"/>
+      <pos x="3020" y="800"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3835,7 +3835,7 @@ Write Back</string>
           <string>ALUR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="1540" y="100"/>
+      <pos x="1540" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3849,7 +3849,7 @@ Write Back</string>
           <string>MRD</string>
         </entry>
       </elementAttributes>
-      <pos x="1540" y="80"/>
+      <pos x="1540" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -3933,7 +3933,7 @@ Write Back</string>
           <string>ALUR_3</string>
         </entry>
       </elementAttributes>
-      <pos x="1540" y="-20"/>
+      <pos x="1540" y="-40"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -3947,7 +3947,7 @@ Write Back</string>
           <string>MRD</string>
         </entry>
       </elementAttributes>
-      <pos x="1540" y="-40"/>
+      <pos x="1540" y="-20"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -4154,7 +4154,7 @@ Write Back</string>
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>MEMReg_CLR</string>
+          <string>EX-MEM_CLR</string>
         </entry>
       </elementAttributes>
       <pos x="2360" y="1420"/>
@@ -4210,7 +4210,7 @@ Write Back</string>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>MEMReg_CLR</string>
+          <string>EX-MEM_CLR</string>
         </entry>
       </elementAttributes>
       <pos x="2400" y="800"/>
@@ -4515,20 +4515,6 @@ end while
         </entry>
       </elementAttributes>
       <pos x="3020" y="1540"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="3"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>MEMReg_CLR</string>
-        </entry>
-      </elementAttributes>
-      <pos x="3020" y="800"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -6169,10 +6155,6 @@ end while
       <p2 x="2760" y="460"/>
     </wire>
     <wire>
-      <p1 x="3020" y="780"/>
-      <p2 x="3020" y="800"/>
-    </wire>
-    <wire>
       <p1 x="1100" y="1000"/>
       <p2 x="1100" y="1040"/>
     </wire>
@@ -6187,6 +6169,10 @@ end while
     <wire>
       <p1 x="1740" y="380"/>
       <p2 x="1740" y="540"/>
+    </wire>
+    <wire>
+      <p1 x="3020" y="780"/>
+      <p2 x="3020" y="800"/>
     </wire>
     <wire>
       <p1 x="3280" y="460"/>
@@ -6339,10 +6325,6 @@ end while
     <wire>
       <p1 x="240" y="260"/>
       <p2 x="240" y="320"/>
-    </wire>
-    <wire>
-      <p1 x="3060" y="800"/>
-      <p2 x="3060" y="820"/>
     </wire>
     <wire>
       <p1 x="1780" y="280"/>
