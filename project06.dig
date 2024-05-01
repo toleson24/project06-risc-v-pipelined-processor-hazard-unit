@@ -1264,7 +1264,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>PCbr_4</string>
+          <string>PCbr_2</string>
         </entry>
       </elementAttributes>
       <pos x="40" y="400"/>
@@ -4438,28 +4438,6 @@ end while
       <pos x="-280" y="700"/>
     </visualElement>
     <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>06-jal-fls-test</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString>EN CLR CLK PROG A0 DONE
-1  1   0   x    x  x
-1  0   0   x    x  x
-while (!(DONE))
-1  0   C   6    x  x
-end while
-1  0   0   0    6  1</dataString>
-          </testData>
-        </entry>
-      </elementAttributes>
-      <pos x="-280" y="780"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -4491,6 +4469,52 @@ end while
       <elementName>Not</elementName>
       <elementAttributes/>
       <pos x="280" y="0"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>ALUEx</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2220" y="380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>ALUEx</string>
+        </entry>
+      </elementAttributes>
+      <pos x="0" y="460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>06-jal-fls-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0 DONE
+1  1   0   x    x  x
+1  0   0   x    x  x
+while (!(DONE))
+1  0   C   6    x  x
+end while
+1  0   0   0    6  1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="-280" y="780"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -5011,10 +5035,6 @@ end while
       <p2 x="2140" y="1320"/>
     </wire>
     <wire>
-      <p1 x="-20" y="940"/>
-      <p2 x="860" y="940"/>
-    </wire>
-    <wire>
       <p1 x="860" y="940"/>
       <p2 x="3140" y="940"/>
     </wire>
@@ -5367,10 +5387,6 @@ end while
       <p2 x="240" y="460"/>
     </wire>
     <wire>
-      <p1 x="-20" y="460"/>
-      <p2 x="40" y="460"/>
-    </wire>
-    <wire>
       <p1 x="640" y="460"/>
       <p2 x="780" y="460"/>
     </wire>
@@ -5381,6 +5397,10 @@ end while
     <wire>
       <p1 x="2620" y="460"/>
       <p2 x="2660" y="460"/>
+    </wire>
+    <wire>
+      <p1 x="0" y="460"/>
+      <p2 x="40" y="460"/>
     </wire>
     <wire>
       <p1 x="1580" y="-80"/>
@@ -5823,6 +5843,10 @@ end while
       <p2 x="1520" y="380"/>
     </wire>
     <wire>
+      <p1 x="2200" y="380"/>
+      <p2 x="2220" y="380"/>
+    </wire>
+    <wire>
       <p1 x="1740" y="380"/>
       <p2 x="2040" y="380"/>
     </wire>
@@ -5939,10 +5963,6 @@ end while
       <p2 x="2320" y="800"/>
     </wire>
     <wire>
-      <p1 x="-20" y="460"/>
-      <p2 x="-20" y="940"/>
-    </wire>
-    <wire>
       <p1 x="20" y="420"/>
       <p2 x="20" y="720"/>
     </wire>
@@ -5977,6 +5997,10 @@ end while
     <wire>
       <p1 x="2200" y="440"/>
       <p2 x="2200" y="880"/>
+    </wire>
+    <wire>
+      <p1 x="2200" y="360"/>
+      <p2 x="2200" y="380"/>
     </wire>
     <wire>
       <p1 x="540" y="780"/>
